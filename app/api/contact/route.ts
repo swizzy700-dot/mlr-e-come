@@ -46,7 +46,7 @@ export async function POST(request: NextRequest) {
     
     await resend.emails.send({
       from: 'noreply@mlrmainline.com',
-      to: 'contact@mlrmainline.com',
+      to: 'mainlinerandyptyltd@gmail.com',
       subject: `New Contact Form: ${name}`,
       html: emailContent.replace(/\n/g, '<br>'),
     });

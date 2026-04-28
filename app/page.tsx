@@ -135,7 +135,7 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         {/* Video Background */}
         <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#2d4a2b] via-[#1f3320] to-[#4a3c6d] opacity-90"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-[#2d4a2b] via-[#1f3320] to-[#4a3c6d] opacity-30"></div>
           <video
             className="w-full h-full object-cover"
             autoPlay
@@ -143,16 +143,16 @@ export default function Home() {
             loop
             playsInline
           >
-            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+            <source src="/he.mp4" type="video/mp4" />
           </video>
         </div>
         
         {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/40 z-10"></div>
+        <div className="absolute inset-0 bg-black/20 z-10"></div>
         
         {/* Hero Content */}
         <div className="relative z-20 text-center px-6 max-w-5xl mx-auto">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-light text-white mb-8 leading-tight animate-fade-in-up">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-8 leading-tight animate-fade-in-up">
             Your website may look impressive but performance is what drives results.
             <br />
             <span className="block text-[#b8860b] font-light">Engineered for Presence. Designed for Growth.</span>
@@ -306,43 +306,6 @@ export default function Home() {
               <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-100">
                 <div className="flex items-start space-x-4">
                   <img 
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&auto=format" 
-                    alt="James Robertson" 
-                    className="w-16 h-16 rounded-full object-cover flex-shrink-0"
-                  />
-                  <div className="flex-1">
-                    <div className="flex items-center mb-2">
-                      <div className="flex text-[#b8860b]">
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                      </div>
-                      <span className="ml-2 text-xs text-gray-500">Verified Google Review</span>
-                    </div>
-                    <h4 className="font-semibold text-gray-900 mb-1">James Robertson</h4>
-                    <p className="text-gray-700 text-sm leading-relaxed">
-                      The website they built for my business completely changed how we attract clients. Clean design and fast performance.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Review Card 2 */}
-              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-200">
-                <div className="flex items-start space-x-4">
-                  <img 
                     src="https://images.unsplash.com/photo-1494790108755-2616b332c1cf?w=80&h=80&fit=crop&crop=face&auto=format" 
                     alt="Emily Carter" 
                     className="w-16 h-16 rounded-full object-cover flex-shrink-0"
@@ -376,8 +339,8 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Review Card 3 */}
-              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-300">
+              {/* Review Card 2 */}
+              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-200">
                 <div className="flex items-start space-x-4">
                   <img 
                     src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face&auto=format" 
@@ -413,49 +376,12 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Review Card 4 */}
-              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-400">
-                <div className="flex items-start space-x-4">
-                  <img 
-                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face&auto=format" 
-                    alt="Sarah Williams" 
-                    className="w-16 h-16 rounded-full object-cover flex-shrink-0"
-                  />
-                  <div className="flex-1">
-                    <div className="flex items-center mb-2">
-                      <div className="flex text-[#b8860b]">
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                      </div>
-                      <span className="ml-2 text-xs text-gray-500">Verified Google Review</span>
-                    </div>
-                    <h4 className="font-semibold text-gray-900 mb-1">Sarah Williams</h4>
-                    <p className="text-gray-700 text-sm leading-relaxed">
-                      Our site speed increased dramatically after their optimization work. Highly recommend their services.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Review Card 5 */}
-              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-500">
+              {/* Review Card 3 */}
+              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-300">
                 <div className="flex items-start space-x-4">
                   <img 
                     src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&auto=format" 
-                    alt="David Martinez" 
+                    alt="Alex Thompson" 
                     className="w-16 h-16 rounded-full object-cover flex-shrink-0"
                   />
                   <div className="flex-1">
@@ -479,51 +405,15 @@ export default function Home() {
                       </div>
                       <span className="ml-2 text-xs text-gray-500">Verified Google Review</span>
                     </div>
-                    <h4 className="font-semibold text-gray-900 mb-1">David Martinez</h4>
+                    <h4 className="font-semibold text-gray-900 mb-1">Alex Thompson</h4>
                     <p className="text-gray-700 text-sm leading-relaxed">
-                      Our e-commerce platform exceeded all expectations. Sales increased 40% in the first month.
+                      Outstanding service and support. They really understand what modern businesses need.
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Review Card 6 */}
-              <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-600">
-                <div className="flex items-start space-x-4">
-                  <img 
-                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop&crop=face&auto=format" 
-                    alt="Lisa Anderson" 
-                    className="w-16 h-16 rounded-full object-cover flex-shrink-0"
-                  />
-                  <div className="flex-1">
-                    <div className="flex items-center mb-2">
-                      <div className="flex text-[#b8860b]">
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.538 1.118l2.8-2.034a1 1 0 011.175 0l2.8 2.034c.784.57 1.838-.197 1.538-1.118l-1.07-3.292a1 1 0 00-.364-1.118L16.453 7.91c-.784-.57-.784-1.91 0-2.48l2.8-2.034c.784-.57.283-1.81-.588-1.81h-3.462a1 1 0 01-.95-.69L9.049 2.927z"/>
-                        </svg>
-                      </div>
-                      <span className="ml-2 text-xs text-gray-500">Verified Google Review</span>
-                    </div>
-                    <h4 className="font-semibold text-gray-900 mb-1">Lisa Anderson</h4>
-                    <p className="text-gray-700 text-sm leading-relaxed">
-                      The maintenance team keeps everything running smoothly. Worth every penny for peace of mind.
-                    </p>
-                  </div>
-                </div>
               </div>
-            </div>
           </div>
         </div>
       </section>
@@ -773,10 +663,10 @@ export default function Home() {
                     <div>
                       <h4 className="font-semibold text-gray-900 mb-1">Email</h4>
                       <a 
-                        href="mailto:contact@mlrmainline.com" 
+                        href="mailto:mainlinerandyptyltd@gmail.com" 
                         className="text-gray-600 hover:text-[#2d4a2b] transition-colors"
                       >
-                        contact@mlrmainline.com
+                        mainlinerandyptyltd@gmail.com
                       </a>
                     </div>
                   </div>
@@ -790,10 +680,10 @@ export default function Home() {
                     <div>
                       <h4 className="font-semibold text-gray-900 mb-1">Phone</h4>
                       <a 
-                        href="tel:+15551234567" 
+                        href="tel:+27659890691" 
                         className="text-gray-600 hover:text-[#2d4a2b] transition-colors"
                       >
-                        +1 (555) 123-4567
+                        +27 65 989 0691
                       </a>
                     </div>
                   </div>
@@ -807,12 +697,12 @@ export default function Home() {
                     <div>
                       <h4 className="font-semibold text-gray-900 mb-1">WhatsApp</h4>
                       <a 
-                        href="https://wa.me/15551234567" 
+                        href="https://wa.me/27659890691" 
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-gray-600 hover:text-[#2d4a2b] transition-colors"
                       >
-                        +1 (555) 123-4567
+                        +27 65 989 0691
                       </a>
                     </div>
                   </div>
