@@ -193,7 +193,7 @@ export default function ServicePage() {
           <div className="flex items-center space-x-3 text-sm">
             <a href="/" className="text-[#6b7280] hover:text-[#2d4a2b] transition-colors">Home</a>
             <span className="text-[#9ca3af]">/</span>
-            <a href="/services" className="text-[#6b7280] hover:text-[#2d4a2b] transition-colors">Services</a>
+            <a href="/#services" className="text-[#6b7280] hover:text-[#2d4a2b] transition-colors">Services</a>
             <span className="text-[#9ca3af]">/</span>
             <span className="text-[#1a1a1a] font-medium">{service.title}</span>
           </div>
@@ -272,12 +272,12 @@ export default function ServicePage() {
             Contact us today to discuss how this premium service can help transform your business
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <button className="btn-primary bg-white text-[#2d4a2b] hover:bg-[#fafaf9] px-8 py-4 text-lg">
+            <a href="/#contact" className="btn-primary bg-white text-[#2d4a2b] hover:bg-[#fafaf9] px-8 py-4 text-lg inline-block text-center">
               Get Started
-            </button>
-            <button className="btn-secondary border-white text-white hover:bg-white hover:text-[#2d4a2b] px-8 py-4 text-lg">
+            </a>
+            <a href="/#services" className="btn-secondary border-white text-white hover:bg-white hover:text-[#2d4a2b] px-8 py-4 text-lg inline-block text-center">
               Learn More
-            </button>
+            </a>
           </div>
         </div>
       </section>

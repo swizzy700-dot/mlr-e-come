@@ -50,11 +50,21 @@ export default function Home() {
   };
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+    // Close mobile menu first
     setIsMenuOpen(false);
+    
+    // Small delay to ensure menu closes before scrolling
+    setTimeout(() => {
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ 
+          behavior: 'smooth',
+          block: 'start'
+        });
+      } else {
+        console.error(`Element with id "${sectionId}" not found`);
+      }
+    }, 100);
   };
 
   return (
@@ -70,7 +80,12 @@ export default function Home() {
             
             {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
-              <a href="#" className="text-gray-600 hover:text-gray-900 transition-colors font-medium">Home</a>
+              <button 
+                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                className="text-gray-600 hover:text-gray-900 transition-colors font-medium"
+              >
+                Home
+              </button>
               <button 
                 onClick={() => scrollToSection('services')}
                 className="text-gray-600 hover:text-gray-900 transition-colors font-medium"
@@ -106,7 +121,12 @@ export default function Home() {
           {isMenuOpen && (
             <div className="md:hidden py-4 border-t border-gray-200">
               <div className="flex flex-col space-y-3">
-                <a href="#" className="text-gray-600 hover:text-gray-900 transition-colors font-medium py-2">Home</a>
+                <button 
+                  onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                  className="text-gray-600 hover:text-gray-900 transition-colors font-medium py-2 text-left"
+                >
+                  Home
+                </button>
                 <button 
                   onClick={() => scrollToSection('services')}
                   className="text-gray-600 hover:text-gray-900 transition-colors font-medium py-2 text-left"
@@ -152,7 +172,7 @@ export default function Home() {
         
         {/* Hero Content */}
         <div className="relative z-20 text-center px-6 max-w-5xl mx-auto">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-8 leading-tight animate-fade-in-up">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-black text-white mb-8 leading-tight animate-fade-in-up" style={{textShadow: '2px 2px 4px rgba(0,0,0,0.5)'}}>
             Your website may look impressive but performance is what drives results.
             <br />
             <span className="block text-[#b8860b] font-light">Engineered for Presence. Designed for Growth.</span>
@@ -378,12 +398,7 @@ export default function Home() {
 
               {/* Review Card 3 */}
               <div className="bg-white rounded-xl shadow-lg p-6 w-80 flex-shrink-0 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 animate-fade-in-up animate-delay-300">
-                <div className="flex items-start space-x-4">
-                  <img 
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face&auto=format" 
-                    alt="Alex Thompson" 
-                    className="w-16 h-16 rounded-full object-cover flex-shrink-0"
-                  />
+                <div className="flex items-start">
                   <div className="flex-1">
                     <div className="flex items-center mb-2">
                       <div className="flex text-[#b8860b]">
